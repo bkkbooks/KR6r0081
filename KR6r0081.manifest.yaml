@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6r0081_000.yaml, hash: 'sha256:2bc83402a5c812f55e148e7ebb8d5e07feb57ce60f6cd494d5312ae443b8bad1'}
+  - {seq: 0, filename: KR6r0081_000.yaml, hash: 'sha256:0e27633dc4136f712924174d6a39da488fa3cb3ce4d31f6aee0a155b7a05e64a'}
   - {seq: 1, filename: KR6r0081_001.yaml, hash: 'sha256:2e6a37ae25dddb7b7e7fa208eafb167b7728987ac49d672188722eea1997a728'}
   - {seq: 2, filename: KR6r0081_002.yaml, hash: 'sha256:8ee11598732cd05c0b1a4aa074d733c17571ddd8bc721a638c8d19cfd887b123'}
   - {seq: 3, filename: KR6r0081_003.yaml, hash: 'sha256:b60ffbb4c2e4691b42114d003d7276b38a57719a450f6ed5986b758e1fa62051'}
   - {seq: 4, filename: KR6r0081_004.yaml, hash: 'sha256:b4a8d75ac50118fd1e6debbeb1cf9f6f03d55bf53dbc69fbcffff4eb77081f08'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0081_000.markers.yaml, hash: 'sha256:0181bc318258fd3f13e4b4849f654cf6b4dfcb3cfd6b9175bb7d5ac46da07b29'}
+  - {seq: 0, role: markers, filename: assets/KR6r0081_000.markers.yaml, hash: 'sha256:0d1ba98733984b78a554a5a72758b54d5829d8b7c97c7a14670b87f711a66434'}
   - {seq: 1, role: markers, filename: assets/KR6r0081_001.markers.yaml, hash: 'sha256:d492368fcc13a54d6bea1e4e2118a5632f11b060123de026be38ed6b7cdc008d'}
   - {seq: 2, role: markers, filename: assets/KR6r0081_002.markers.yaml, hash: 'sha256:e61c911c3145c87414e275ebea97db7eb74327efc802447e5f404b87499ed7a2'}
   - {seq: 3, role: markers, filename: assets/KR6r0081_003.markers.yaml, hash: 'sha256:fa7e14f4da0fcb4b089151ebd95c0e220527ce75d8fbc0afc73bf21831e29c59'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0081_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 淨土聖賢錄續編發凡
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0081_X_000-mulu-2
     span:
-    - front
+    - body
     - 422
     - 422
   label: 淨土聖賢錄續編偈
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0081_X_000-mulu-3
     span:
-    - front
+    - body
     - 737
     - 737
   label: 淨土聖賢錄續編目次
@@ -2073,7 +2073,7 @@ table_of_contents:
   label: 謝春華
   type: mulu
   level: 1
-hash: sha256:d7ef95dc66fc8693b068bdc3f817341d3d0db6227157eb51d1b38709405d3961
+hash: sha256:54410d853e2c9501929d6e43debe11d95e240ce5f3acf373913061b371b8719c
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
